@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv*/
+
+# Editors and OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Large or temporary results (keep CSV summaries under version control)
+results/**/*.npy
+results/**/*.npz
+results/**/*.pkl
+results/tmp/
